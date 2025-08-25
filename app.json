@@ -29,6 +29,9 @@
       "eas": {
         "projectId": "0fd51b2d-6e61-431d-a446-2f7c7ab8caff"
       }
+    },
+    "android": {
+      "package": "com.dannycodess.BioHotel"
     }
   }
 }
